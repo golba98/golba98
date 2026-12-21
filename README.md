@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="[https://jordanvorsterwebsite.online](https://jordanvorsterwebsite.com/)"><img src="https://img.shields.io/badge/Website-jordanvorsterwebsite.online-0A66C2?style=flat-square" alt="Website"></a>
+  <a href="https://jordanvorsterwebsite.com/"><img src="https://img.shields.io/badge/Website-jordanvorsterwebsite.com-0A66C2?style=flat-square" alt="Website"></a>
   <img src="https://img.shields.io/badge/Eastern_Cape-South_Africa-007749?style=flat-square" alt="South Africa">
   <img src="https://img.shields.io/badge/I_like-dogs_🐕-orange?style=flat-square" alt="I like dogs">
 </p>
@@ -42,7 +42,7 @@ I like dogs, coding and maths. Most of what I build starts with wanting to know 
       <a href="https://github.com/golba98/3D_Portfolio_Website"><b>3D Portfolio</b></a><br>
       My desk modelled in Blender and rendered with Three.js, with a working desktop inside.<br><br>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-      · <a href="https://jordanvorsterwebsite.online">live</a>
+      · <a href="https://jordanvorsterwebsite.com/">live</a>
     </td>
   </tr>
 </table>
