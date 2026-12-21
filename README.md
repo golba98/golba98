@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jordanvorsterwebsite.online"><img src="https://img.shields.io/badge/Website-jordanvorsterwebsite.online-0A66C2?style=flat-square" alt="Website"></a>
+  <a href="[https://jordanvorsterwebsite.online](https://jordanvorsterwebsite.com/)"><img src="https://img.shields.io/badge/Website-jordanvorsterwebsite.online-0A66C2?style=flat-square" alt="Website"></a>
   <img src="https://img.shields.io/badge/Eastern_Cape-South_Africa-007749?style=flat-square" alt="South Africa">
   <img src="https://img.shields.io/badge/I_like-dogs_🐕-orange?style=flat-square" alt="I like dogs">
 </p>
