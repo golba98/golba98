@@ -29,7 +29,7 @@ I like dogs, coding and maths. Most of what I build starts with wanting to know 
       <a href="https://github.com/golba98/SyncroEdit"><b>SyncroEdit</b></a><br>
       Real-time collaborative editor on Cloudflare Workers, Durable Objects and Yjs.<br><br>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-      · <a href="https://syncroedit.online">live</a>
+      · <a href="https://syncroedit.com">live</a>
     </td>
   </tr>
   <tr>
