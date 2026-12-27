@@ -22,8 +22,8 @@ I like dogs, coding and maths. Most of what I build starts with wanting to know 
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/golba98/Ubume-CLI"><b>Ubume</b></a><br>
-      A terminal workspace for coding agents: one TUI for Codex, Claude Code and local models.<br><br>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+      A native terminal workspace for coding agents: one TUI for Codex, Claude Code, Antigravity, Mistral Vibe and local models.<br><br>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/golba98/SyncroEdit"><b>SyncroEdit</b></a><br>
@@ -49,22 +49,22 @@ I like dogs, coding and maths. Most of what I build starts with wanting to know 
 
 ### More projects
 
-- **Codexa LLM** · language models from scratch: [v1 PyTorch](https://github.com/golba98/Codexa-LLM-v1-PyTorch) → [v2 NumPy with my own autograd](https://github.com/golba98/Codexa-LLM-v2-NumPy) → [v3 250M params](https://github.com/golba98/Codexa-LLM-v3-PyTorch-250M)
+- **Codexa LLM** · language models from scratch (Python): [v1 PyTorch](https://github.com/golba98/Codexa-LLM-v1-PyTorch) → [v2 NumPy with my own autograd](https://github.com/golba98/Codexa-LLM-v2-NumPy) → [v3 250M params](https://github.com/golba98/Codexa-LLM-v3-PyTorch-250M)
 - [**GiCo**](https://github.com/golba98/GiCo) · shell command suggestions for Linux from small local models (Rust)
 - [**HP Prime Dev Toolkit**](https://github.com/golba98/hp-prime-development-toolkit) · check, run, debug and test PPL programs from the terminal (Rust)
 - [**Forest RPG v2**](https://github.com/golba98/Forest-RPG-v2) · pixel-art action RPG with procedurally generated forests (TypeScript, PixiJS)
 - [**IT Pixel Forger**](https://github.com/golba98/IT_Pixel_Forger) · turns any image into an animated block mosaic (C++23, Qt)
 - [**HTTP Server**](https://github.com/golba98/HTTP-Server) · HTTP/1.1 server written from scratch (C++23)
-- [**MyGUI**](https://github.com/golba98/MyGUI) · small C++ GUI library on OpenGL and GLFW
+- [**MyGUI**](https://github.com/golba98/MyGUI) · small GUI library on OpenGL and GLFW (C++20)
 - [**Game Development**](https://github.com/golba98/Game_Development) · procedural top-down RPG engine (JavaScript, p5.js)
 
 ### Stack
 
 <p>
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue">
